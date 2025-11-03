@@ -129,7 +129,7 @@ simulate:
 	-l $(test_folder)/$(test).log \
 	-coverage all \
 	-covoverwrite \
-	-covtest $(test_folder)/ \
+	-covtest $(test) \
   +plusarg_ignore \
 
 	mv *.vcd $(test_folder)/$(test).vcd
